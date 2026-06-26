@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Catch The Box</title>
+
+  <style>
+
+    body{
+      margin:0;
+      height:100vh;
+      overflow:hidden;
+      font-family:Arial;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#111;
+      color:white;
+    }
+
+    #box{
+      width:80px;
+      height:80px;
+      background:tomato;
+      position:absolute;
+      border-radius:10px;
+      cursor:pointer;
+      transition: transform 0.15s;
+    }
+
+    h1{
+      position:fixed;
+      top:20px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<h1>Catch the Box 😈</h1>
+
+<div id="box"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
